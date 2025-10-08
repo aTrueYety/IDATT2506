@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">oving3</string>
+    <string name="navn">Navn</string>
+    <string name="f_dselsdato">Fødselsdato</string>
+    <string name="lagre">Lagre</string>
+    <string name="legg_til_venn">Legg til venn</string>
+</resources>
